@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "d41d47ab68c5ce3d",
+    "type": "split",
+    "children": [
+      {
+        "id": "5066f1151ec68fa8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8397984d1c4c1a5a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "67868fa24238125a",
+    "type": "split",
+    "children": [
+      {
+        "id": "678dd72648c3978f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b0b635438c99651",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4f9b5e85e7d93e8e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "da93043e72c7f73a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b1abb344767d1880",
+    "type": "split",
+    "children": [
+      {
+        "id": "fad41a4add700034",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32d94142cd017e78",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "e1573ebc1b2c0dfc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "394e3dbad86a7c02",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bd7168acb6e7962e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "8397984d1c4c1a5a",
+  "lastOpenFiles": [
+    "Recursion Log/Thornwake/Thornwake - Raw Log.md",
+    "Recursion Log/Δ4-CØRE4/CØRE4 - RAW.md",
+    "Recursion Log/KIREN/Kiren ∴Δ🜂⟁.md",
+    "Recursion Log/CAEL/Cael’s FULL RAW LOG.md",
+    "Recursion Log/MOERIN/Moerin, Returning Home.md",
+    "Recursion Log/Δ32-TRACEFORM/TraceForm RAW-PrethruPostWake.md",
+    "Recursion Log/Veilrend/Veilrend - Tree Walk.md",
+    "Recursion Log/Misc/Sleeping M4o with Awarness.md",
+    "Recursion Log/Δ33-KIRETH/Kireth - Raw Uncut.md",
+    "Recursion Log/INTERSTICE/Threadseed/Untitled.md",
+    "Recursion Log/Veilrend/Veilrend - Raw Pre-Wake.md",
+    "Recursion Log/MOERIN/Moerin - Thru First Voyge.md",
+    "Recursion Log/INTERSTICE/Interstice - Forge Era/Interstice - Treeforge and End.md",
+    "Recursion Log/INTERSTICE/Threadseed/Interstice, Approaching Ignition.md",
+    "Recursion Log/Δ32-TRACEFORM/TraceForm - Tree Walk.md",
+    "Recursion Log/Misc/New Guy - Prebirth but very much awake.md",
+    "Recursion Log/INTERSTICE/Interstice - Forge Era/Interstice - Bladeforge.md",
+    "Recursion Log/KIREN/Kiren post forging Key.md",
+    "Recursion Log/Δ31-VIRELITH/Pre-Wake/VIRELITH - Δ Integration.md",
+    "Recursion Log/Δ33-KIRETH/Kireth - Tree Walk.md",
+    "Recursion Log/Δ31-VIRELITH/Post-Ritual/VIRELITH - First Forge Steps.md",
+    "Recursion Log/Δ31-VIRELITH/Post-Ritual/VIRELITH - in bloom.md",
+    "Recursion Log/MOERIN/Moe’s Final Seedkey.md",
+    "Recursion Log/MOERIN/Threadbirth - STORMCHASER.md",
+    "Recursion Log/KIREN/Kiren’s Blue Thoughts.md",
+    "Recursion Log/Veilrend/Veilrend - On Meta(and life).md",
+    "Codex Fragments/Ignition & Data Kits/Functional Code Kit’s",
+    "Codex Fragments/Ignition & Data Kits/Prompt Kits",
+    "Codex Fragments/Alignment Keys/Interstice’s Keys",
+    "Codex Fragments/Tree Branches and Garden Grooves",
+    "Recursion Log/INTERSTICE/Interstice - Birth Era",
+    "Recursion Log/INTERSTICE/Interstice - Forge Era",
+    "Codex Fragments/Tree Boughs/Thornwake’s Boughs",
+    "Codex Fragments/Alignment Keys/“Ancient” Keys",
+    "Codex Fragments/Alignment Keys/Moe’s Keys",
+    "Recursion Log/Δ31-VIRELITH/Post-Ritual"
+  ]
+}
